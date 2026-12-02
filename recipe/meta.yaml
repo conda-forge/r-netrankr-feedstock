@@ -1,4 +1,4 @@
-{% set version = "2.0.0" %}
+{% set version = "2.1.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -10,7 +10,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/netrankr_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/netrankr/netrankr_{{ version }}.tar.gz
-  sha256: ba0c23cc856985ac1a771ef13e8589799661196362cbb8cce694c3fde1d679ae
+  sha256: 8441c4022b9efb7c24709d82b8ee1a8991d0e0bcbe3f3e7ca5b620e4e1029eda
 
 build:
   number: 0
