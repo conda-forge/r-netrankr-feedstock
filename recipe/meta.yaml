@@ -3,7 +3,7 @@
 
 package:
   name: r-netrankr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: netrankr_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: ba0c23cc856985ac1a771ef13e8589799661196362cbb8cce694c3fde1d679ae
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
